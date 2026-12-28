@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f2027,50:203a43,100:2c5364&text=Abu%20Talha&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Cyber%20Security%20Awareness%20Creator%20%7C%20Web%20Developer&descAlignY=58&descSize=18" width="100%" alt="Abu Talha banner"/>
+<img src="assets/hero-3d.svg" width="100%" alt="Abu Talha 3D animated banner"/>
 
 <img src="abu-talha.jpg" width="150" alt="Abu Talha" style="border-radius:50%"/>
 
@@ -29,26 +29,11 @@
 
 ## 🚀 About Me
 
-```python
-class AbuTalha:
-    def __init__(self):
-        self.name = "Abu Talha"
-        self.role = "Cyber Security Awareness Creator & Web Developer"
-        self.company = "Cyber Solution BD"
-        self.location = "Bangladesh"
-        self.focus = [
-            "Online Safety Education",
-            "Web Development",
-            "WordPress Plugins & Themes",
-            "Digital Products",
-            "AI Automation",
-        ]
+<div align="center">
+<img src="assets/python-terminal.svg" width="100%" alt="Abu Talha Python terminal"/>
+</div>
 
-    def mission(self):
-        return "Make technology safer and easier for everyday people."
-```
-
-আমি বাংলাদেশি সাইবার সিকিউরিটি সচেতনতা নির্মাতা ও ওয়েব ডেভেলপার, **Cyber Solution BD**-এর প্রতিষ্ঠাতা এবং **Visa Maktab Online** পরিচালনা করি। বাংলা টিউটোরিয়ালের মাধ্যমে ফিশিং, OTP/QR স্ক্যাম, পাসওয়ার্ড নিরাপত্তা, পাবলিক Wi-Fi-এর ঝুঁকি, AI ভয়েস-ক্লোন প্রতারণা ও অ্যাকাউন্ট সুরক্ষা স্ক্রিনে দেখিয়ে শেখাই।
+I am a Bangladeshi **Cyber Security Awareness Creator** and **Web Developer**, founder of **Cyber Solution BD**, and operator of **Visa Maktab Online**. I teach practical online safety in Bengali — phishing, OTP/QR scams, password security, public Wi-Fi risks, AI voice-clone fraud and account protection — always showing every step on screen.
 
 ---
 
@@ -125,6 +110,32 @@ class AbuTalha:
 
 - **DokanKotha** — AI call-and-chat ordering plugin for WooCommerce shops. *Submitted to WordPress.org and under review.*
 - **DokanGhor** — WordPress theme. *Submitted to WordPress.org and under review.*
+
+---
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=talha441&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" alt="GitHub trophies"/>
+</div>
+
+---
+
+## 🧰 Open-Source Security Tools
+
+<div align="center">
+<a href="https://github.com/talha441/securepass-checker"><img src="https://github-readme-stats.vercel.app/api/pin/?username=talha441&repo=securepass-checker&theme=tokyonight&hide_border=true" alt="SecurePass Checker"/></a>
+<a href="https://github.com/talha441/phishguard-url-scanner"><img src="https://github-readme-stats.vercel.app/api/pin/?username=talha441&repo=phishguard-url-scanner&theme=tokyonight&hide_border=true" alt="PhishGuard URL Scanner"/></a>
+<a href="https://github.com/talha441/webshield-headers-checker"><img src="https://github-readme-stats.vercel.app/api/pin/?username=talha441&repo=webshield-headers-checker&theme=tokyonight&hide_border=true" alt="WebShield Headers Checker"/></a>
+<a href="https://github.com/talha441/scamshield-message-detector"><img src="https://github-readme-stats.vercel.app/api/pin/?username=talha441&repo=scamshield-message-detector&theme=tokyonight&hide_border=true" alt="ScamShield Message Detector"/></a>
+</div>
+
+| Tool | What it does |
+|---|---|
+| 🔐 **SecurePass Checker** | Local password-strength, entropy and pattern analysis |
+| 🎣 **PhishGuard URL Scanner** | Scores suspicious links before you click |
+| 🛡️ **WebShield Headers Checker** | Grades website security headers with fix guidance |
+| 📩 **ScamShield Message Detector** | Bengali + English OTP/bKash/prize scam detection |
 
 ---
 
