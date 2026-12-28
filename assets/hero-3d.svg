@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#020617"/><stop offset=".5" stop-color="#0f2a43"/><stop offset="1" stop-color="#3b0764"/></linearGradient>
+<linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00e5ff"/><stop offset=".5" stop-color="#7c4dff"/><stop offset="1" stop-color="#ff4081"/></linearGradient>
+<filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="900" height="260" rx="28" fill="url(#bg)"/>
+<g opacity=".55" stroke="#38bdf8" stroke-width="1">
+<path d="M0 210 L900 120 M0 240 L900 150 M0 180 L900 90"/>
+<path d="M120 260 L330 0 M300 260 L510 0 M480 260 L690 0 M660 260 L870 0"/>
+</g>
+<g filter="url(#glow)">
+<g transform="translate(150,130)">
+<animateTransform attributeName="transform" type="translate" values="150,130;150,112;150,130" dur="4s" repeatCount="indefinite"/>
+<polygon points="0,-72 64,-36 0,0 -64,-36" fill="#00e5ff" opacity=".92"/>
+<polygon points="-64,-36 0,0 0,76 -64,38" fill="#2563eb" opacity=".92"/>
+<polygon points="64,-36 0,0 0,76 64,38" fill="#9333ea" opacity=".92"/>
+<path d="M0,-72 L64,-36 L64,38 L0,76 L-64,38 L-64,-36 Z" fill="none" stroke="#fff" stroke-width="2"/>
+<text y="8" text-anchor="middle" font-family="Arial Black,Arial" font-size="30" fill="#fff">AT</text>
+</g>
+</g>
+<text x="270" y="92" font-family="Arial Black,Arial" font-size="52" fill="#fff">ABU TALHA</text>
+<text x="272" y="132" font-family="Consolas,monospace" font-size="22" fill="url(#neon)">Cyber Security • Web Developer • Founder</text>
+<text x="272" y="168" font-family="Consolas,monospace" font-size="18" fill="#cbd5e1">Building safer digital products from Bangladesh</text>
+<g font-family="Consolas,monospace" font-size="15">
+<rect x="272" y="190" width="92" height="30" rx="15" fill="#e34f26"/><text x="318" y="210" text-anchor="middle" fill="#fff">HTML5</text>
+<rect x="376" y="190" width="82" height="30" rx="15" fill="#1572b6"/><text x="417" y="210" text-anchor="middle" fill="#fff">CSS3</text>
+<rect x="470" y="190" width="104" height="30" rx="15" fill="#3776ab"/><text x="522" y="210" text-anchor="middle" fill="#fff">Python</text>
+<rect x="586" y="190" width="112" height="30" rx="15" fill="#16a34a"/><text x="642" y="210" text-anchor="middle" fill="#fff">Security</text>
+</g>
+<circle cx="812" cy="58" r="7" fill="#00e5ff"><animate attributeName="r" values="5;10;5" dur="2s" repeatCount="indefinite"/></circle>
+<circle cx="845" cy="92" r="5" fill="#ff4081"><animate attributeName="r" values="4;8;4" dur="2.6s" repeatCount="indefinite"/></circle>
+</svg>
