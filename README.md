@@ -37,6 +37,12 @@ I am a Bangladeshi **Cyber Security Awareness Creator** and **Web Developer**, f
 
 ---
 
+<div align="center"><img src="assets/divider.svg" width="100%" alt="Animated divider"/></div>
+
+<div align="center"><img src="assets/skills.svg" width="100%" alt="Core expertise"/></div>
+
+---
+
 ## 🛠️ Tech Stack
 
 <div align="center">
@@ -121,7 +127,7 @@ I am a Bangladeshi **Cyber Security Awareness Creator** and **Web Developer**, f
 
 ---
 
-## 🧰 Open-Source Security Tools
+## 🧰 Open-Source Security Tools — 34 Live Projects
 
 <div align="center">
 <a href="https://github.com/talha441/securepass-checker"><img src="https://github-readme-stats.vercel.app/api/pin/?username=talha441&repo=securepass-checker&theme=tokyonight&hide_border=true" alt="SecurePass Checker"/></a>
@@ -136,6 +142,36 @@ I am a Bangladeshi **Cyber Security Awareness Creator** and **Web Developer**, f
 | 🎣 **PhishGuard URL Scanner** | Scores suspicious links before you click |
 | 🛡️ **WebShield Headers Checker** | Grades website security headers with fix guidance |
 | 📩 **ScamShield Message Detector** | Bengali + English OTP/bKash/prize scam detection |
+| 🔑 **Secure Password Generator** | Strong passwords & passphrases, generated locally |
+| 🧾 **File Hash Verifier** | SHA-256/SHA-512 download integrity check |
+| 📧 **Email Header Analyzer** | SPF/DKIM/DMARC spoofing signals |
+| 🔒 **SSL Certificate Checker** | TLS issuer, protocol & expiry countdown |
+| 🌐 **DNS Lookup Toolkit** | A/AAAA/MX/TXT/NS/CNAME via DNS-over-HTTPS |
+| 🧮 **Subnet Calculator Pro** | IPv4 network, broadcast & host range |
+| 📡 **Website Uptime Checker** | Status, response time & watch mode |
+| 🔎 **SEO Meta Analyzer** | Title, description, Open Graph & alt-text score |
+| 🖼️ **Image Privacy Checker** | EXIF/GPS metadata leak detection |
+| 🗂️ **Duplicate File Finder** | Content-hash duplicates & wasted space |
+| 🕵️ **Website Security Auditor** | Headers, cookies & exposed-path audit for your own site |
+| 🔗 **Broken Link Checker** | Broken/redirect link QA for websites |
+| 🩺 **API Health Checker** | API status, latency, JSON & CORS checks |
+| 📱 **Android APK Analyzer** | APK permissions, URLs & risk triage |
+| 🚨 **Log Threat Analyzer** | SQLi/XSS/traversal/scanner log detection |
+| ♿ **Accessibility Auditor** | Alt text, labels, headings & lang checks |
+| 🎨 **Color Palette Studio** | Designer color harmonies in HEX |
+| 🌈 **CSS Gradient Studio** | Copy-ready CSS gradients + SVG export |
+| ⭐ **Favicon Generator** | Instant gradient SVG favicon |
+| 🧰 **JSON Toolkit Pro** | Format, minify, validate & query JSON |
+| 👥 **Facebook Page Impersonation Checker** | Look-alike Page/name/URL impersonation score |
+| 📷 **QR Payment Scam Checker** | Decode-first QR payment danger check |
+| 💼 **Fake Job Offer Detector BD** | Bengali/English recruitment-fraud signals |
+| 🧩 **WordPress Plugin Risk Auditor** | Risky PHP patterns in plugin ZIPs |
+| 🧭 **Chrome Extension Permission Auditor** | Manifest permission risk explained |
+| 🎙️ **AI Voice Clone Scam Shield** | Emergency-call clone scam score + safe-word checklist |
+| 📱 **Virtual Mobile Studio** | Virtual Android phone on PC, 1–16 GB RAM manager |
+| 💻 **Virtual PC on Mobile** | QEMU/Termux virtual PC lab on Android |
+| 🌐 **Virtual Browser Studio** | Isolated Chrome profiles + device emulation |
+| 🧪 **Cross-Platform Virtual Lab** | Legal Android/iOS/macOS/Windows virtualization routes |
 
 ---
 
@@ -154,6 +190,22 @@ I am a Bangladeshi **Cyber Security Awareness Creator** and **Web Developer**, f
 
 ---
 
+## 🐍 Contribution Snake
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/talha441/talha441/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake"/>
+</div>
+
+---
+
+## 💬 Developer Quote
+
+<div align="center">
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Developer quote"/>
+</div>
+
+---
+
 ## 🎯 What I Do
 
 - 🔐 Teach practical cyber security and online safety in Bengali
@@ -162,6 +214,15 @@ I am a Bangladeshi **Cyber Security Awareness Creator** and **Web Developer**, f
 - 📱 Create Android apps, Chrome extensions and digital products
 - 🤖 Explore AI automation for content, business and education
 - 🎬 Produce educational, news and story-based digital media
+
+---
+
+## 🤝 Open to Collaborate
+
+- 🛡️ Cyber security awareness projects and Bengali safety education
+- 💻 Websites, WordPress/WooCommerce and digital products
+- 🧰 Open-source security and developer tools
+- 🎬 Educational media and community technology
 
 ---
 
